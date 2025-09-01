@@ -6,42 +6,41 @@ import {
   DialogTitle,
   DialogDescription,
   DialogTrigger,
-} from "@/components/ui/dialog";
+} from "./ui/dialog";
 import { motion } from "framer-motion";
 
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    description: "A beautiful landing page app using React and Tailwind.",
-    details:
-      "This project demonstrates a responsive landing page with smooth animations, built with React, TailwindCSS, and Supabase for backend integration.",
+    title: "NGO data project",
+    description: "Structuring and modernizing of organization data.",
+    details:"A real life project that structured and modernize data collection, storage and analysis and visualization for an international NGO making the already existing structure more efficient, effective and sustainable to carry on for more years.",
     image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS", "Supabase"],
+    tags: ["biquery", "advance exel", "Sql"],
     demoUrl: "#",
     githubUrl: "#",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "Data/analytical engineering",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
+      "Competitor analytics dashboard with engineering, modelling, visualization and deployment for stakeholder.",
     details:
       "Built with TypeScript and Next.js, this dashboard uses D3.js for complex data visualizations and supports real-time filtering.",
     image: "/projects/project2.png",
-    tags: ["TypeScript", "D3.js", "Next.js"],
+    tags: ["Python", "Python", "dbt cloud", "Airflow", "GCP - cloud storage biqquery"],
     demoUrl: "#",
     githubUrl: "#",
   },
   {
     id: 3,
-    title: "E-commerce Platform",
+    title: "Data for fintech operation",
     description:
       "Full-featured e-commerce platform with user authentication and payment processing.",
     details:
       "This platform integrates Stripe for payments, Node.js for backend APIs, and React for a seamless user experience.",
     image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
+    tags: ["Power Bi", "Metabse", "Sql", "Clickhouse"],
     demoUrl: "#",
     githubUrl: "#",
   },

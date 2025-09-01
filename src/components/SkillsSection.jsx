@@ -3,25 +3,25 @@ import { cn } from "@/lib/utils";
 
 const skills = [
   // Frontend
-  { name: "HTML/CSS", level: 95, category: "datawarehouse" },
-  { name: "JavaScript", level: 90, category: "datawarehouse" },
-  { name: "React", level: 90, category: "datawarehouse" },
-  { name: "TypeScript", level: 85, category: "datawarehouse" },
-  { name: "Tailwind CSS", level: 90, category: "datawarehouse" },
-  { name: "Next.js", level: 80, category: "datawarehouse" },
+  { name: "Big query", level: 95, category: "datawarehouse" },
+  { name: "Sql", level: 90, category: "datawarehouse" },
+  { name: "Python", level: 90, category: "datawarehouse" },
+  { name: "Advance excel", level: 85, category: "datawarehouse" },
+  { name: "Clickhouse", level: 90, category: "datawarehouse" },
+  { name: "Snowflakes", level: 80, category: "datawarehouse" },
 
   // Backend
-  { name: "Node.js", level: 80, category: "pipeline" },
-  { name: "Express", level: 75, category: "pipeline" },
-  { name: "MongoDB", level: 70, category: "pipeline" },
-  { name: "PostgreSQL", level: 65, category: "pipeline" },
-  { name: "GraphQL", level: 60, category: "pipeline" },
+  { name: "Airflow", level: 80, category: "pipeline" },
+  { name: "Github action", level: 75, category: "pipeline" },
+  { name: "DBT", level: 70, category: "pipeline" },
+  //{ name: "PostgreSQL", level: 65, category: "pipeline" },
+  //{ name: "GraphQL", level: 60, category: "pipeline" },
 
   // Tools
-  { name: "Git/GitHub", level: 90, category: "visualization" },
-  { name: "Docker", level: 70, category: "visualization" },
-  { name: "Figma", level: 85, category: "visualization" },
-  { name: "VS Code", level: 95, category: "visualization" },
+  { name: "Power bi", level: 90, category: "visualization" },
+  { name: "Looker studio", level: 85, category: "visualization" },
+  { name: "Metabase", level: 95, category: "visualization" },
+  { name: "SSRS", level: 70, category: "visualization" },
 ];
 
 const categories = ["all", "datawarehouse", "pipeline", "visualization"];

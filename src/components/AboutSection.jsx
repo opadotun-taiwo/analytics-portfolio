@@ -65,7 +65,7 @@ export const AboutSection = () => {
                   <User className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Pipeline Design and automation</h4>
+                  <h4 className="font-semibold text-lg">Pipeline Design and workflow orchestration</h4>
                   <p className="text-muted-foreground">
                     Designing intuitive user interfaces and seamless user
                     experiences.
